@@ -1,0 +1,4 @@
+335c3e879f5c34818bbcbc85c5fb371856c1222d4b9dfe4645881b70669d193b  PengHustVN-0.3.3-linux-x86_64-glibc2.44-prebuilt.tar.zst
+fbfbf33b3a03123cbd8137a9927254ef4ea9e86192486163c7dded193a37b22f  PengHustVN-0.3.3-source.tar.zst
+12fe8071af1aa833ff02b50bdfd1f24135602c1f27915f9ceac0656db6a1a715  PengHustVN-0.3.3-over-PengVIn-0.3.3.patch
+20ec972e73234e9f812852a0a15631dc836eb6fbc2d8784ebd851a36892741fa  INSTALL_VI.md
