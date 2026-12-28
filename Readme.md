@@ -31,16 +31,16 @@ Script sẽ tự kiểm tra khả năng tương thích của `bin/penghustvn` v�
 
 ## Cách 2: Cài đặt từ Mã nguồn (Khuyên dùng cho mọi Linux distro)
 
-### Bước 1: Cài các gói phụ thuộc
+### Bước 1: Cài các gói phụ thuộc dựa trên hệ điều hành
 
-- **Arch Linux / CachyOS / EndeavourOS / Manjaro:**
+- **Nếu hệ điều hành là Arch Linux / CachyOS / EndeavourOS / Manjaro:**
   ```bash
   sudo pacman -S --needed base-devel git python rustup glslang ninja cmake \
     vulkan-headers vulkan-icd-loader libxcb libx11 libxshmfence libxrandr \
     wayland libpipewire libxcursor libxi libxss libxkbcommon-x11 fontconfig \
     alsa-lib libpulse mesa
   ```
-- **Fedora / Nobara:**
+- **Nếu hệ điều hành là Fedora / Nobara:**
   ```bash
   sudo dnf install gcc gcc-c++ make git python3 glslang ninja-build cmake \
     vulkan-headers vulkan-loader-devel libxcb-devel libX11-devel \
@@ -48,21 +48,20 @@ Script sẽ tự kiểm tra khả năng tương thích của `bin/penghustvn` v�
     libXcursor-devel libXi-devel libXScrnSaver-devel libxkbcommon-x11-devel \
     fontconfig-devel alsa-lib-devel pulseaudio-libs-devel
   ```
-- **Ubuntu / Debian / Linux Mint / Pop!_OS:**
+- **Nếu hệ điều hành là Ubuntu / Debian / Linux Mint / Pop!_OS:**
   ```bash
   sudo apt install build-essential git python3 glslang-tools ninja-build cmake \
     libvulkan-dev libxcb1-dev libx11-dev libxshmfence-dev libxrandr-dev \
     libwayland-dev libpipewire-0.3-dev libxcursor-dev libxi-dev libxss-dev \
     libxkbcommon-x11-dev libfontconfig1-dev libasound2-dev libpulse-dev
   ```
-- **Rust toolchain (nếu chưa có):**
+- **SteamOS / hệ điều hành bất biến (Bazzite, Silverblue...):** chạy các bước trên bên trong container **Distrobox** (Arch hoặc Fedora).
+### Bước 2: Cài Rust toolchain (nếu chưa có)
   ```bash
   curl --proto '=https' --tlsv1.2 -sSf https://sh.rustup.rs | sh
   rustup toolchain install stable && rustup default stable
   ```
-- **SteamOS / hệ điều hành bất biến (Bazzite, Silverblue...):** chạy các bước trên bên trong container **Distrobox** (Arch hoặc Fedora).
-
-### Bước 2: Giải nén và cài đặt
+### Bước 3: Giải nén và cài đặt
 
 ```bash
 tar --zstd -xf PengHustVN-0.3.3-source.tar.zst
